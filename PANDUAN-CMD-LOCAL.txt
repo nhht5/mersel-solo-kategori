@@ -1,0 +1,19 @@
+PANDUAN UJI COBA MULTIPLAYER MERSEL DI JARINGAN YANG SAMA (LAN)
+
+1. Ekstrak ZIP ke folder, misalnya C:\MERSEL-LAN.
+2. Pastikan komputer server dan HP/komputer pemain tersambung ke Wi-Fi yang sama.
+3. Buka CMD di folder MERSEL-LAN (klik address bar File Explorer, ketik cmd, Enter).
+4. Jalankan: npm install
+5. Setelah selesai, jalankan: npm start
+6. Di komputer server buka: http://localhost:8080
+7. Ketik ipconfig di CMD lain, cari IPv4 Address pada adapter Wi-Fi (contoh 192.168.1.10).
+8. Di HP/komputer lain yang memakai Wi-Fi sama, buka: http://192.168.1.10:8080 (ganti dengan IPv4 server).
+9. Pemain pertama klik BUAT PARTY. Pemain kedua klik JOIN PARTY dan masukkan kode Party.
+10. Kedua pemain tekan SAYA SIAP. Host menekan MULAI BALAPAN.
+
+CATATAN:
+- Server harus tetap menyala selama pertandingan.
+- Uji coba ini khusus jaringan lokal yang sama; belum untuk jaringan internet berbeda.
+- Firebase tidak diperlukan untuk mode LAN ini.
+- Jika Windows Firewall bertanya, izinkan Node.js pada jaringan Private.
+- Untuk menghentikan server tekan Ctrl+C pada CMD server.

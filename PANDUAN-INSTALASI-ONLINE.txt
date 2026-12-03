@@ -1,0 +1,5 @@
+MERSEL — CATATAN VERSI UJI COBA LAN
+Versi ini memakai server Node.js lokal + Socket.IO untuk fitur Party.
+Akses multiplayer hanya tersedia untuk perangkat pada jaringan Wi-Fi/LAN yang sama.
+Untuk akses lintas jaringan/internet diperlukan konfigurasi hosting dan server publik terpisah.
+Lihat PANDUAN-CMD-LOCAL.txt untuk langkah menjalankan.
